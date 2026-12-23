@@ -6,7 +6,7 @@ st.set_page_config(page_title="Nassau Candy Profitability", layout="wide")
 
 @st.cache_data
 def get():
-    return load_data("data/nassau_clean.csv")
+    return load_data("nassau_clean.csv")
 df = get()
 
 # ---- Sidebar filters ----
